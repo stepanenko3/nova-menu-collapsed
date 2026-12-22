@@ -1,20 +1,15 @@
 {
     "private": true,
+    "type": "module",
     "scripts": {
-        "dev": "npm run development",
-        "development": "mix",
-        "watch": "mix watch",
-        "watch-poll": "mix watch -- --watch-options-poll=1000",
-        "hot": "mix watch --hot",
-        "prod": "npm run production",
-        "production": "mix --production",
-        "nova:install": "npm --prefix='../../vendor/laravel/nova' ci"
+        "dev": "vite build --watch",
+        "build": "vite build",
+        "test": "node --test tests/js/tool.test.js"
     },
     "devDependencies": {
-        "@vue/compiler-sfc": "^3.2.22",
-        "laravel-mix": "^6.0.41",
-        "postcss": "^8.3.11",
-        "vue-loader": "^16.8.3"
+        "vite": "^8.4.5"
     },
-    "dependencies": {}
+    "engines": {
+        "node": ">=20.19"
+    }
 }
